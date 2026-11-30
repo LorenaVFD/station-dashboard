@@ -1,8 +1,8 @@
 {
   "status": "off",
-  "verifiedAt": "2026-11-27T10:58:09+00:00",
-  "feedAt": "2026-11-24T14:26:59+00:00",
-  "checkedAt": "2026-11-30T09:56:32+00:00",
-  "ok": false,
-  "note": "Feed is stale (last updated 11/24/2026 08:26 AM)"
+  "verifiedAt": "2026-11-30T23:27:14+00:00",
+  "feedAt": "2026-11-30T14:31:17+00:00",
+  "checkedAt": "2026-11-30T23:27:14+00:00",
+  "ok": true,
+  "note": "McLennan not listed in feed (80 counties banned statewide; feed time 11/30/2026 08:31 AM CT)"
 }
