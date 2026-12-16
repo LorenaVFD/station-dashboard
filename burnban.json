@@ -1,8 +1,8 @@
 {
   "status": "off",
-  "verifiedAt": "2026-12-16T01:19:02+00:00",
-  "feedAt": "2026-12-15T14:15:27+00:00",
-  "checkedAt": "2026-12-16T12:32:10+00:00",
-  "ok": false,
-  "note": "Could not read feed: <urlopen error timed out>"
+  "verifiedAt": "2026-12-16T21:48:27+00:00",
+  "feedAt": "2026-12-16T14:23:55+00:00",
+  "checkedAt": "2026-12-16T21:48:27+00:00",
+  "ok": true,
+  "note": "McLennan not listed in feed (80 counties banned statewide; feed time 12/16/2026 08:23 AM CT)"
 }
